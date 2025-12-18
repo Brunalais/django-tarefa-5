@@ -1,0 +1,8 @@
+<h3>Excluir {{ cliente.nome }}?</h3>
+
+<form method="post">
+  {% csrf_token %}
+  <button type="submit">Confirmar</button>
+</form>
+
+<a href="{% url 'cliente_list' %}">Cancelar</a>
